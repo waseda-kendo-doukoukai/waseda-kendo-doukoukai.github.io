@@ -153,7 +153,6 @@ details.year .body { padding: 4px 20px 16px; }
 /* ---------- カレンダー（Googleカレンダーの埋め込み） ---------- */
 .gcal { width: 100%; border: 1px solid var(--line); display: block; }
 .gcal-month { height: 600px; }
-.gcal-agenda { height: 420px; display: none; }
 .grid-2 .gcal-month { height: 460px; }  /* ホームの2段組の中では低めにする */
 
 /* ---------- フッター ---------- */
@@ -173,8 +172,7 @@ details.year .body { padding: 4px 20px 16px; }
   .join-band { padding: 14px 18px; }
   .join-band strong { font-size: 16px; }
   .flex { flex-direction: column; }
-  .gcal-month { display: none; }
-  .gcal-agenda { display: block; }
+  .gcal-month, .grid-2 .gcal-month { height: 480px; }
   .list time { min-width: 7.5em; }
   table.info, table.info tbody, table.info tr { display: block; }
   table.info th, table.info td { display: block; width: 100%; border-top: none; }
