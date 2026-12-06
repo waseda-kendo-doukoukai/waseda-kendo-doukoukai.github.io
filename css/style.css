@@ -154,7 +154,7 @@ details.year .body { padding: 4px 20px 16px; }
 .gcal { width: 100%; border: 1px solid var(--line); display: block; }
 .gcal-month { height: 600px; }
 .gcal-agenda { height: 420px; display: none; }
-.gcal-home { height: 320px; }
+.grid-2 .gcal-month { height: 460px; }  /* ホームの2段組の中では低めにする */
 
 /* ---------- フッター ---------- */
 .site-footer { background: #ececec; text-align: center; padding: 20px; font-size: 13px; }
