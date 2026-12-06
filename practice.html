@@ -14,11 +14,9 @@
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
-  <script src="js/calendar-data.js" defer></script>
-  <script src="js/calendar.js" defer></script>
 </head>
 <body>
-  <!-- ===== ヘッダー（全ページ共通。変更するときは7ページすべて同じように直す） ===== -->
+  <!-- ===== ヘッダー（全ページ共通。変更するときは全ページ同じように直す） ===== -->
   <header class="site-header">
     <div class="wrap">
       <a class="logo" href="index.html"><small>早稲田大学公認</small><span>早稲田大学剣道同好会</span></a>
@@ -30,9 +28,7 @@
     <ul>
         <li><a href="index.html">ホーム</a></li>
         <li><a href="about.html">サークル紹介</a></li>
-        <li><a href="member.html">幹部紹介</a></li>
         <li><a href="result.html">試合結果</a></li>
-        <li><a href="photo.html">写真館</a></li>
         <li><a href="practice.html" aria-current="page">練習日・場所</a></li>
         <li><a href="newcomer.html">新歓情報</a></li>
         <li><a href="join.html">入会案内</a></li>
@@ -57,8 +53,11 @@
 
     <section class="section" id="calendar-section">
       <h2 class="sec-title">CALENDAR<small>稽古・行事カレンダー</small></h2>
-      <!-- ▼ カレンダーの中身は js/calendar-data.js で編集する（ここは編集不要） -->
-      <div id="calendar"><p class="note">カレンダーを読み込んでいます…</p></div>
+      <!-- ▼ 予定は広報用GmailのGoogleカレンダー「稽古・行事」で編集する（このファイルは編集不要）。
+           PCでは月表示、スマホでは予定リスト表示に自動で切り替わる -->
+      <iframe class="gcal gcal-month" src="https://calendar.google.com/calendar/embed?src=a46a03c3ee7805ae35c43d7ad256de167cedf8b6b5af1d4d33758b37f67c0ec4%40group.calendar.google.com&amp;ctz=Asia%2FTokyo&amp;hl=ja&amp;showTitle=0&amp;showPrint=0&amp;showCalendars=0&amp;showTz=0&amp;mode=MONTH" title="稽古・行事カレンダー（月表示）" loading="lazy"></iframe>
+      <iframe class="gcal gcal-agenda" src="https://calendar.google.com/calendar/embed?src=a46a03c3ee7805ae35c43d7ad256de167cedf8b6b5af1d4d33758b37f67c0ec4%40group.calendar.google.com&amp;ctz=Asia%2FTokyo&amp;hl=ja&amp;showTitle=0&amp;showPrint=0&amp;showCalendars=0&amp;showTz=0&amp;mode=AGENDA" title="稽古・行事カレンダー（予定リスト）" loading="lazy"></iframe>
+      <p><a href="https://calendar.google.com/calendar/render?cid=a46a03c3ee7805ae35c43d7ad256de167cedf8b6b5af1d4d33758b37f67c0ec4%40group.calendar.google.com" target="_blank" rel="noopener">自分のGoogleカレンダーに追加する</a></p>
       <p class="note">予定は変更になることがあります。最新情報は公式SNSもご確認ください。</p>
     </section>
 

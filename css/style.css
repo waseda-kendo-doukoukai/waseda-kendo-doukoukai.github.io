@@ -104,14 +104,6 @@ table.info { width: 100%; border-collapse: collapse; margin: 8px 0 16px; }
 table.info th, table.info td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
 table.info th { background: var(--gray); width: 9em; white-space: nowrap; }
 
-/* 幹部カード */
-.officers { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
-.officer { border: 1px solid var(--line); border-top: 4px solid var(--maroon); padding: 14px 16px; background: #fff; }
-.officer .role { font-size: 13px; color: var(--maroon); font-weight: bold; }
-.officer .name { font-size: 20px; font-weight: bold; margin: 2px 0; }
-.officer .dept { font-size: 13px; color: #666; }
-.officer .comment { margin: 8px 0 0; font-size: 14px; }
-.officer .comment::before { content: "「"; } .officer .comment::after { content: "」"; }
 
 /* 試合結果（年度ごとに開閉） */
 details.year { border: 1px solid var(--line); margin-bottom: 10px; }
@@ -128,22 +120,13 @@ details.year .body { padding: 4px 20px 16px; }
 .match ul { margin: 0; padding-left: 1.4em; }
 .match .award { color: #8a5a00; }
 
-/* カード型リンク（写真館・リンク集） */
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
-.card {
-  display: block; border: 1px solid var(--line); padding: 14px 16px; text-decoration: none; color: var(--ink);
-  background: #fff; transition: .2s;
-}
-.card:hover { border-color: var(--maroon); box-shadow: 0 2px 8px rgba(0,0,0,.08); opacity: 1; }
-.card strong { display: block; color: var(--maroon); }
-.card span { font-size: 13px; color: #666; }
-
 /* SNSボタン */
 .sns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
 .sns a {
-  display: inline-block; padding: 8px 18px; border-radius: 999px; background: var(--nav); color: #fff;
-  text-decoration: none; font-weight: bold; font-size: 14px;
+  display: inline-flex; align-items: center; gap: 15px; padding: 8px 20px 8px 14px; border-radius: 999px;
+  background: var(--nav); color: #fff; text-decoration: none; font-weight: bold; font-size: 14px;
 }
+.sns .sns-ico { width: 30px; height: 30px; flex: none; }
 
 .btn {
   display: inline-block; background: var(--maroon); color: #fff; text-decoration: none;
@@ -167,43 +150,11 @@ details.year .body { padding: 4px 20px 16px; }
 .join-band span { font-size: 14px; border: 1px solid rgba(255,255,255,.7); padding: 4px 14px; border-radius: 999px; }
 .join-band:hover { background: var(--maroon-dark); opacity: 1; }
 
-/* ---------- カレンダー ---------- */
-.cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
-.cal-head strong { font-size: 20px; }
-.cal-head button {
-  background: #fff; border: 1px solid var(--line); padding: 6px 14px; border-radius: 4px; cursor: pointer; font: inherit;
-}
-.cal-head button:hover { border-color: var(--maroon); color: var(--maroon); }
-.cal-grid { border: 1px solid var(--line); border-bottom: none; }
-.cal-row { display: grid; grid-template-columns: repeat(7, 1fr); }
-.cal-dow { text-align: center; font-size: 13px; font-weight: bold; background: var(--gray); padding: 4px 0; border-bottom: 1px solid var(--line); }
-.cal-cell { min-height: 84px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 4px; overflow: hidden; }
-.cal-row .cal-cell:last-child { border-right: none; }
-.cal-cell.empty { background: #fafafa; }
-.cal-cell.today { background: #fff8e6; }
-.cal-cell.today .cal-date { background: var(--maroon); color: #fff; border-radius: 50%; }
-.cal-date { display: inline-block; min-width: 24px; text-align: center; font-size: 13px; font-weight: bold; line-height: 24px; }
-.d0 .cal-date, .cal-dow.d0 { color: #c0392b; }
-.d6 .cal-date, .cal-dow.d6 { color: #2361a6; }
-.cal-cell.today .cal-date { color: #fff; }
-.cal-mark {
-  display: block; font-size: 11px; line-height: 1.4; padding: 1px 4px; margin-top: 2px; border-radius: 3px;
-  overflow-wrap: anywhere;
-}
-.cal-tag { display: inline-block; font-size: 12px; padding: 0 6px; border-radius: 3px; margin-right: 6px; }
-.t-practice { background: #e8eef7; color: #1f3d66; }
-.t-match    { background: #f6dede; color: #70201e; }
-.t-event    { background: #e3f1e5; color: #23552d; }
-.t-extra    { background: #fff0cc; color: #6b4a00; }
-.t-open     { background: #ece4f5; color: #4b2d73; }
-.t-cancel   { background: #ececec; color: #555; text-decoration: line-through; }
-.cal-tag.t-cancel { text-decoration: none; }
-.cal-legend { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
-.cal-time { margin-left: 8px; color: #666; font-size: 13px; white-space: nowrap; }
-.cal-note { margin-left: 8px; color: #888; font-size: 13px; white-space: nowrap; }
-.cal-list { max-height: none; }
-.cal-next { margin: 0 0 8px; padding: 6px 12px; background: var(--gray); border-left: 4px solid var(--maroon); }
-.cal-next p { margin: 2px 0; }
+/* ---------- カレンダー（Googleカレンダーの埋め込み） ---------- */
+.gcal { width: 100%; border: 1px solid var(--line); display: block; }
+.gcal-month { height: 600px; }
+.gcal-agenda { height: 420px; display: none; }
+.gcal-home { height: 320px; }
 
 /* ---------- フッター ---------- */
 .site-footer { background: #ececec; text-align: center; padding: 20px; font-size: 13px; }
@@ -222,23 +173,9 @@ details.year .body { padding: 4px 20px 16px; }
   .join-band { padding: 14px 18px; }
   .join-band strong { font-size: 16px; }
   .flex { flex-direction: column; }
-  .cal-cell { min-height: 52px; padding: 2px; }
-  .cal-mark { font-size: 0; height: 6px; padding: 0; margin-top: 3px; }
-  .cal-mark.t-practice { background: #8ea8d0; }
-  .cal-mark.t-match    { background: #b5544f; }
-  .cal-mark.t-event    { background: #6aa776; }
-  .cal-mark.t-extra    { background: #e0b23c; }
-  .cal-mark.t-open     { background: #9a7cc4; }
-  .cal-mark.t-cancel   { background: #b0b0b0; }
+  .gcal-month { display: none; }
+  .gcal-agenda { display: block; }
   .list time { min-width: 7.5em; }
-  .cal-legend .cal-tag::before { content: ""; display: inline-block; width: 12px; height: 6px; margin-right: 4px; vertical-align: middle; border-radius: 2px; }
-  .cal-legend .t-practice::before { background: #8ea8d0; }
-  .cal-legend .t-match::before    { background: #b5544f; }
-  .cal-legend .t-event::before    { background: #6aa776; }
-  .cal-legend .t-extra::before    { background: #e0b23c; }
-  .cal-legend .t-open::before     { background: #9a7cc4; }
-  .cal-legend .t-cancel::before   { background: #b0b0b0; }
-  .cal-date { font-size: 12px; min-width: 20px; line-height: 20px; }
   table.info, table.info tbody, table.info tr { display: block; }
   table.info th, table.info td { display: block; width: 100%; border-top: none; }
   table.info tr:first-child th { border-top: 1px solid var(--line); }
