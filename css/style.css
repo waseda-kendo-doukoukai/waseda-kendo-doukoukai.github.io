@@ -58,6 +58,8 @@ a:hover { opacity: .8; }
   font-weight: bold; font-size: 14px; line-height: 52px; transition: .3s; white-space: nowrap;
 }
 .site-nav a:hover, .site-nav a[aria-current="page"] { background: #fff; color: #000; opacity: 1; }
+/* 今いるページはえんじ色で縁取りして分かりやすくする */
+.site-nav a[aria-current="page"] { box-shadow: inset 0 0 0 3px var(--maroon); color: var(--maroon); }
 
 /* ---------- メイン ---------- */
 main { background: #fff; }
