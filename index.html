@@ -43,19 +43,21 @@
     <a class="join-band" href="join.html"><strong>入会は学年問わず通年で受け付けています！</strong><span>会費・入会の流れはこちら ›</span></a>
 
     <div class="grid-2">
-      <!-- ▼ NEWS：新しいものを一番上に1行追加する -->
+      <!-- ▼ NEWS：新しいお知らせは、固定の行（class="pinned"）のすぐ下に1行追加する。
+           数が増えると枠の中だけスクロールし、固定の行は常に一番上に残る -->
       <section class="section">
         <h2 class="sec-title">NEWS<small>更新情報</small></h2>
-        <ul class="list">
-          <li><time>2026/12/01</time><span>公式ホームページをリニューアルしました。</span></li>
+        <ul class="list news-list">
+          <li class="pinned"><time>2026/12/01</time><span>公式ホームページをリニューアルしました。</span><svg class="pin-ico" viewBox="0 0 24 24" role="img" aria-label="固定"><path fill="currentColor" d="M14.6 2.2a1 1 0 0 1 1.4 0l5.8 5.8a1 1 0 0 1 0 1.4l-1.1 1.1a1 1 0 0 1-1.1.2l-3.2 3.2.4 3.4a1 1 0 0 1-.3.8l-1.2 1.2a1 1 0 0 1-1.4 0L10 15.4l-5.6 5.6-1.4-1.4L8.6 14l-3.9-3.9a1 1 0 0 1 0-1.4l1.2-1.2a1 1 0 0 1 .8-.3l3.4.4 3.2-3.2a1 1 0 0 1 .2-1.1z"/></svg></li>
         </ul>
+        <p class="news-hint" hidden>枠の中をスクロールすると過去のお知らせが見られます</p>
       </section>
 
       <!-- ▼ SCHEDULE：Googleカレンダー「稽古・行事」が自動で表示される（ここは編集不要） -->
       <section class="section">
         <h2 class="sec-title">SCHEDULE<small>今後の予定</small></h2>
         <iframe class="gcal gcal-month" src="https://calendar.google.com/calendar/embed?src=a46a03c3ee7805ae35c43d7ad256de167cedf8b6b5af1d4d33758b37f67c0ec4%40group.calendar.google.com&amp;ctz=Asia%2FTokyo&amp;hl=ja&amp;showTitle=0&amp;showPrint=0&amp;showCalendars=0&amp;showTz=0&amp;mode=MONTH" title="今後の予定（月表示）" loading="lazy"></iframe>
-        <p><a href="practice.html#calendar-section">カレンダーを見る</a></p>
+        <p><a href="practice.html">練習場所・アクセスを見る ›</a></p>
       </section>
     </div>
 

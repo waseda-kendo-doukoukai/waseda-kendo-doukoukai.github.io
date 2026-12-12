@@ -14,4 +14,10 @@
   document.querySelectorAll('[data-current-year]').forEach(function (el) {
     el.textContent = now.getFullYear();
   });
+
+  // NEWS：お知らせが枠に収まらなくなったら「スクロールできます」の案内を出す
+  document.querySelectorAll('.news-list').forEach(function (list) {
+    var hint = list.parentNode.querySelector('.news-hint');
+    if (hint && list.scrollHeight > list.clientHeight + 1) hint.hidden = false;
+  });
 })();
