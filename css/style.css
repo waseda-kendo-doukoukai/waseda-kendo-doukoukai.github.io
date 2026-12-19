@@ -146,6 +146,17 @@ details.year .body { padding: 4px 20px 16px; }
 .join-band span { font-size: 14px; border: 1px solid rgba(255,255,255,.7); padding: 4px 14px; border-radius: 999px; }
 .join-band:hover { background: var(--maroon-dark); opacity: 1; }
 
+/* ---------- 右下に常に出る入会ボタン（入会案内以外の全ページ） ---------- */
+.fab-join {
+  position: fixed; right: 20px; bottom: 20px; z-index: 60;
+  width: 96px; height: 96px; border-radius: 50%; border: 3px solid #fff;
+  background: var(--maroon); color: #fff; text-decoration: none; font-weight: bold; font-size: 15px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  line-height: 1.3; text-align: center; box-shadow: 0 4px 14px rgba(0,0,0,.25);
+}
+.fab-join small { font-size: 11px; font-weight: normal; }
+.fab-join:hover { background: var(--maroon-dark); opacity: 1; }
+
 /* ---------- カレンダー（Googleカレンダーの埋め込み） ---------- */
 .gcal { width: 100%; border: 1px solid var(--line); display: block; }
 .gcal-month { height: 600px; }
@@ -179,6 +190,9 @@ details.year .body { padding: 4px 20px 16px; }
   .section { padding: 28px 18px; }
   .join-band { padding: 14px 18px; }
   .join-band strong { font-size: 16px; }
+  .fab-join { width: 78px; height: 78px; right: 12px; bottom: 12px; font-size: 13px; }
+  .fab-join small { font-size: 10px; }
+  .site-footer { padding-bottom: 100px; }  /* 右下の入会ボタンでフッターが隠れないように */
   .flex { flex-direction: column; }
   .gcal-month, .grid-2 .gcal-month { height: 480px; }
   .steps { grid-template-columns: 1fr; gap: 18px; }
