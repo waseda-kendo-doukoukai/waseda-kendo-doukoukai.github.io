@@ -18,6 +18,10 @@
   // NEWS：お知らせが枠に収まらなくなったら「スクロールできます」の案内を出す
   document.querySelectorAll('.news-list').forEach(function (list) {
     var hint = list.parentNode.querySelector('.news-hint');
-    if (hint && list.scrollHeight > list.clientHeight + 1) hint.hidden = false;
+    if (hint && list.scrollHeight > list.clientHeight + 1) {
+      // 文言はJSで入れる（HTMLに書くとGoogleの検索結果の説明文に出てしまうため）
+      hint.textContent = '枠の中をスクロールすると過去のお知らせが見られます';
+      hint.hidden = false;
+    }
   });
 })();
