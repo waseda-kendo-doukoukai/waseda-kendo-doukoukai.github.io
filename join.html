@@ -15,6 +15,7 @@
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
+  <script src="js/sheet.js" defer></script>
 </head>
 <body>
   <!-- ===== ヘッダー（全ページ共通。変更するときは全ページ同じように直す） ===== -->
@@ -53,15 +54,15 @@
       <!-- ▼ 入会フォームのURLは年度ごとに変わる場合がある。変わったら下の2か所の href を書き換える -->
       <div class="flow-btns">
         <a class="btn" href="https://www.instagram.com/wsdkendodkk/" target="_blank" rel="noopener">InstagramのDMで連絡する</a>
-        <a class="btn btn-outline" href="https://forms.gle/u8imTkKzoUQThHz98" target="_blank" rel="noopener">入会フォームを開く</a>
+        <a class="btn btn-outline" data-sheet="form" href="https://forms.gle/u8imTkKzoUQThHz98" target="_blank" rel="noopener">入会フォームを開く</a>
       </div>
       <p>DMの前に入会フォームを記入しておいていただくと、手続きがスムーズです。その場合は、DMで「フォーム記入済み」とお知らせください。</p>
       <h3>費用</h3>
       <table class="info">
-        <tr><th>会費</th><td>年額 16,000円</td></tr>
-        <tr><th>垂れネーム</th><td>3,500円</td></tr>
+        <tr><th>会費</th><td>年額 <span data-sheet="fee">16,000</span>円</td></tr>
+        <tr><th>垂れネーム</th><td><span data-sheet="tare">3,500</span>円</td></tr>
       </table>
-      <p class="note">※垂れネームは基本的に入会時に全員揃いで作成します（会費と合わせて 19,500円）。</p>
+      <p class="note">※垂れネームは基本的に入会時に全員揃いで作成します（会費と合わせて <span data-sheet="total">19,500</span>円）。</p>
       <p class="note">フォームでは学籍番号・住所・緊急連絡先・LINEのアカウント名などを伺います。段位をお持ちの方は全剣連番号と取得年月日もご用意ください。個人情報の取り扱いはフォームの冒頭に記載しています。<br>早稲田大学の学生は、MyWasedaでの手続きも必要です（大学から正規の会員と認められるための手続きです）。詳細は入会後にご案内します。</p>
     </section>
 

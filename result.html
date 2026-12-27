@@ -15,6 +15,7 @@
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
+  <script src="js/sheet.js" defer></script>
 </head>
 <body>
   <!-- ===== ヘッダー（全ページ共通。変更するときは全ページ同じように直す） ===== -->
@@ -44,19 +45,8 @@
     <section class="section">
       <h1 class="page-title">RESULTS<small>試合結果</small></h1>
       <p>各年度の試合結果です。年度名をクリックすると開きます。</p>
-      <!-- ▼ 新しい年度は一番上に追加する。ひな形：
-      <details class="year" open>
-        <summary>2026年度</summary>
-        <div class="body">
-          <div class="match">
-            <h4>【大会名(月/日)】</h4>
-            <p>女子：結果(メンバー)</p>
-            <p>男子：結果(メンバー)</p>
-          </div>
-        </div>
-      </details>
-      （一番上の年度だけ open を付けると最初から開いた状態になる）
-      -->
+      <!-- ▼ 編集画面で入れた結果がここに出る。「準備中」の年度は入れ替わり、結果が書いてある年度には続きとして足される -->
+      <div data-sheet="result"></div>
       <details class="year" open>
         <summary>2026年度</summary>
         <div class="body">
